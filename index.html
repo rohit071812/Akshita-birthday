@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>A Special Birthday Surprise ❤️</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Welcome Screen -->
+    <section id="welcomeScreen" class="screen welcome-screen">
+        <div class="welcome-content">
+            <h1>A Special Day</h1>
+            <p>Someone wonderful deserves something magical...</p>
+            <button id="startButton">Open Your Surprise ❤️</button>
+        </div>
+    </section>
+
+    <!-- Birthday Cake Screen -->
+    <section id="cakeScreen" class="screen cake-screen" hidden>
+        <h1>Happy Birthday, Akshita!</h1>
+
+        <div class="cake">
+            <div class="candle">
+                <div class="flame"></div>
+            </div>
+            <div class="cake-layer layer-top"></div>
+            <div class="cake-layer layer-middle"></div>
+            <div class="cake-layer layer-bottom"></div>
+        </div>
+
+        <h2>Make a wish, Akshita! ✨</h2>
+        <p>May your day be as beautiful as you are.</p>
+        <button id="cakeContinueButton">Continue the Surprise 🎈</button>
+    </section>
+
+    <!-- Balloon Screen -->
+    <section id="balloonScreen" class="screen balloon-screen" hidden>
+        <h1>A Little Something for You 💗</h1>
+        <p>Tap each balloon to discover a little message.</p>
+
+        <div class="balloon-container">
+            <div class="balloon" data-message="You make ordinary days feel special. ❤️"></div>
+            <div class="balloon" data-message="Never stop being the wonderful person you are. 🌸"></div>
+            <div class="balloon" data-message="You deserve all the happiness in the world. ✨"></div>
+            <div class="balloon" data-message="May your dreams turn into beautiful realities. 💜"></div>
+            <div class="balloon" data-message="Here's to countless more beautiful memories! 🎀"></div>
+        </div>
+
+        <div id="balloonPopup" class="popup" hidden>
+            <div class="popup-content">
+                <p id="balloonMessage"></p>
+                <button id="closePopupButton">Close ❤️</button>
+            </div>
+        </div>
+
+        <button id="balloonContinueButton">Explore Our Memories 📸</button>
+    </section>
+
+    <!-- Memory Lane Screen -->
+    <section id="galleryScreen" class="screen gallery-screen" hidden>
+        <h1>Our Memory Lane 📸</h1>
+        <p class="gallery-intro">Some moments deserve to be remembered forever.</p>
+
+        <div class="gallery-container">
+            <button id="prevButton" class="gallery-arrow">❮</button>
+
+            <div class="polaroid">
+                <img id="memoryImage" src="photos/photo1.jpg" alt="A special memory">
+                <h2 id="memoryTitle">A Beautiful Memory</h2>
+                <p id="memoryCaption">A moment worth remembering ❤️</p>
+            </div>
+
+            <button id="nextButton" class="gallery-arrow">❯</button>
+        </div>
+
+        <div id="galleryDots" class="gallery-dots"></div>
+        <p id="memoryCounter">1 / 5</p>
+
+        <p class="gallery-note">Every picture holds a little piece of happiness. 💗</p>
+
+        <button id="letterButton">Open Your Birthday Letter 💌</button>
+    </section>
+
+    <!-- Birthday Letter Screen -->
+    <section id="letterScreen" class="screen letter-screen" hidden>
+        <h1>A Letter Just for You 💌</h1>
+        <p>There's something I've been wanting to tell you...</p>
+
+        <div id="letterEnvelope" class="letter-envelope">
+            <div class="envelope-flap"></div>
+            <div class="envelope-body">
+                <span>For Akshita ❤️</span>
+            </div>
+        </div>
+
+        <button id="openLetterButton">Open Your Letter 💗</button>
+
+        <div id="birthdayLetter" class="birthday-letter" hidden>
+            <h2>Dear Akshita Kadian</h2>
+
+            <p>
+                i keep thinking about how lucky I got with you. You have seen me at my worst and stayed anyway , and i do not thank you nearly enough for that ❤️
+            </p>
+
+            <p>
+                This year I hope you achieve everything you ever wished for ...
+            </p>
+
+            <p class="letter-signoff">
+                Happy Birthday bby ❤️
+            </p>
+
+            <button id="letterCloseButton">Close Letter 💌</button>
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
